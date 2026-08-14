@@ -133,3 +133,19 @@ Sou uma pessoa dedicada, curiosa e gosto de aprender na prática. Meu objetivo �
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg"
 />
 </p>
+<br/>
+<br/>
+
+## 📊 Estatísticas
+
+<p align="center">
+  <img
+    height="180"
+    src="https://github-stats-extended.vercel.app/api?username=Vitorr005&theme=dark&show"
+  />
+
+  <img
+    height="180"
+    src="https://github.com/Vitorr005/github-readme-stats"
+  />
+</p>
